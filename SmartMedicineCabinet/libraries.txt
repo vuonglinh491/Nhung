@@ -1,0 +1,6 @@
+# Arduino libraries required for SmartMedicineCabinet
+# Example:
+# - LiquidCrystal_I2C
+# - MFRC522
+# - DHT sensor library
+# - Servo
